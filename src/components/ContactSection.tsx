@@ -317,33 +317,72 @@ const ContactSection = () => {
             viewport={{ once: true }}
             className="space-y-5 sm:space-y-6"
           >
-            {[
-              { icon: Phone, title: "Phone", info: "+92 302 2120509" },
-              { icon: Mail, title: "Email", info: "info@smartcodeit.com" },
-              { icon: MapPin, title: "Location", info: "Karachi, Pakistan" },
-            ].map((item) => {
-              const Icon = item.icon;
-              return (
-                <div
-                  key={item.title}
-                  className="glass rounded-3xl p-5 flex items-start gap-4 border border-white/10 shadow-sm"
-                >
-                  <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
-                    <Icon className="text-primary" size={20} />
-                  </div>
-                  <div>
-                    <div className="text-sm font-medium text-muted-foreground">{item.title}</div>
-                    <div className="text-foreground font-semibold">{item.info}</div>
-                  </div>
-                </div>
-              );
-            })}
+            {/* Phone */}
+            <a
+              href="tel:+923022120509"
+              className="group glass rounded-3xl p-5 flex items-start gap-4 border border-white/10 hover:border-primary/30 transition-all shadow-sm cursor-pointer"
+            >
+              <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+                <Phone className="text-primary" size={20} />
+              </div>
+              <div>
+                <div className="text-sm font-medium text-muted-foreground">Phone</div>
+                <div className="text-foreground font-semibold">+92 302 2120509</div>
+              </div>
+            </a>
 
+            {/* Email */}
+            <a
+              href="mailto:info@smartcodeitsolutions.com"
+              className="group glass rounded-3xl p-5 flex items-start gap-4 border border-white/10 hover:border-primary/30 transition-all shadow-sm cursor-pointer"
+            >
+              <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+                <Mail className="text-primary" size={20} />
+              </div>
+              <div>
+                <div className="text-sm font-medium text-muted-foreground">Email</div>
+                <div className="text-foreground font-semibold">info@smartcodeitsolutions.com</div>
+              </div>
+            </a>
+
+            {/* Head Office Location */}
+            <a
+              href="https://www.google.com/maps?q=24.9500389,67.0778705&z=17&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group glass rounded-3xl p-5 flex items-start gap-4 border border-white/10 hover:border-primary/30 transition-all shadow-sm cursor-pointer"
+            >
+              <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+                <MapPin className="text-primary" size={20} />
+              </div>
+              <div>
+                <div className="text-sm font-medium text-muted-foreground">Location - Head Office</div>
+                <div className="text-foreground font-semibold">SmartCode IT Solution (View on Maps)</div>
+              </div>
+            </a>
+
+            {/* Second Branch Location */}
+            <a
+              href="https://www.google.com/maps/search/IBTIHAJ%20Trading%20Company%20(ITC)/@24.95230519,67.07671515,17z?hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group glass rounded-3xl p-5 flex items-start gap-4 border border-white/10 hover:border-primary/30 transition-all shadow-sm cursor-pointer"
+            >
+              <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+                <MapPin className="text-primary" size={20} />
+              </div>
+              <div>
+                <div className="text-sm font-medium text-muted-foreground">Location - Branch Office</div>
+                <div className="text-foreground font-semibold">DTF Printing Branch (View on Maps)</div>
+              </div>
+            </a>
+
+            {/* WhatsApp */}
             <a
               href="https://wa.me/923022120509"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center gap-4 glass rounded-3xl p-5 border border-white/10 hover:border-primary/30 transition-all shadow-sm"
+              className="group flex items-center gap-4 glass rounded-3xl p-5 border border-white/10 hover:border-primary/30 transition-all shadow-sm cursor-pointer"
             >
               <div className="w-12 h-12 rounded-2xl bg-neon-green/20 flex items-center justify-center">
                 <MessageCircle className="text-primary" size={20} />

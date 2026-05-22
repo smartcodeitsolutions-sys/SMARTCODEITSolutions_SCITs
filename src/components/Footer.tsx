@@ -1,9 +1,7 @@
-import { useState } from "react";
 import logo from "@/assets/smartcode-logo.png";
 import { Linkedin, Instagram, Youtube } from "lucide-react";
 
 const Footer = () => {
-  const [email, setEmail] = useState("");
 
   return (
     <footer className="border-t border-border py-16">
@@ -11,26 +9,15 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-10 mb-12">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <img src={logo} alt="SmartCode" className="h-8 w-8 rounded-md" />
-              <span className="text-lg font-bold text-foreground">Smart<span className="text-primary">Code</span></span>
+              <img src={logo} alt="SmartCode IT Solutions" className="h-8 w-8 rounded-md" />
+              <span className="text-lg font-bold text-foreground">
+                Smart<span className="text-primary">Code IT Solutions</span>
+              </span>
             </div>
             
             <p className="text-foreground text-base md:text-lg max-w-md mb-6 leading-relaxed font-semibold">
-              Excellence through focus. We accept a limited number of projects each month to ensure every client receives our full strategic attention.
+              SmartCode IT Solutions is a full-service digital transformation company specializing in web development, web design, digital marketing, custom software, and e-commerce solutions. Excellence through focus. We accept a limited number of projects each month to ensure every client receives our full strategic attention.
             </p>
-            {/* Newsletter */}
-            <form onSubmit={(e) => { e.preventDefault(); setEmail(""); }} className="flex gap-2">
-              <input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="Enter your email"
-                className="flex-1 px-4 py-2.5 rounded-lg bg-secondary border border-border text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50"
-              />
-              <button type="submit" className="px-5 py-2.5 rounded-lg bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 transition-opacity">
-                Subscribe
-              </button>
-            </form>
           </div>
           <div>
             <h4 className="font-bold text-foreground mb-4 text-sm">Services</h4>
@@ -80,7 +67,7 @@ const Footer = () => {
           </a>
         </div>
         <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Smart Code IT Solutions. All rights reserved.
+          © {new Date().getFullYear()} SmartCode IT Solutions. All rights reserved.
         </div>
       </div>
     </footer>

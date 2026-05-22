@@ -21,7 +21,7 @@ const projects = [
     images: ["/P-1/01.png", "/P-1/02.png", "/P-1/03.png", "/P-1/04.png"],
     caseStudy: {
       status: "Discontinued Project ⚒️",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       github: "https://github.com/smartcodeitsolutions-sys/Blood_Bridge",
       overview:
         "Blood Bridge is a full-stack blood donation management system designed to connect donors and recipients quickly during emergencies. It allows users to register as donors, search by blood group and location, and submit blood requests through a simple and responsive interface.",
@@ -42,7 +42,7 @@ const projects = [
     color: "neon-glow-cyan",
     images: ["/p2/1.png", "/p2/2.png", "/p2/3.png"],
     caseStudy: {
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       github: "https://github.com/smartcodeitsolutions-sys/SocialSync-Pro__SCITs",
       overview:
         "SocialSync Pro is a modern and professional Social Media Management (SMM) platform designed for agencies, businesses, creators, and digital marketing teams. It provides a centralized dashboard for managing content, scheduling posts, handling campaigns, monitoring analytics, and organizing team workflows efficiently.",
@@ -63,7 +63,7 @@ const projects = [
     color: "neon-glow-green",
     images: ["/p3/1.png", "/p3/2.png", "/p3/3.png"],
     caseStudy: {
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       github: "https://github.com/smartcodeitsolutions-sys/STOREBRIDGE_SCITs",
       overview:
         "StoreBridge is a powerful and scalable multi-vendor e-commerce platform built to connect vendors and customers in one seamless marketplace ecosystem. The platform enables multiple sellers to manage their own stores, products, and orders while providing customers with a smooth shopping experience.",

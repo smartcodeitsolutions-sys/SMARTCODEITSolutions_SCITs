@@ -20,7 +20,7 @@ const caseStudiesData = [
       overview: "Performance-driven full-stack development for modern, scalable, and conversion-optimized digital platforms.",
       problem: "Legacy platform had 8+ second load times, poor UX, and high bounce rates causing lead loss.",
       solution: "Rebuilt with React and Next.js architecture, mobile-first design, and SSR for speed, SEO, and experience.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Lightning-fast optimization", "Mobile-first architecture", "Modern UI/UX system", "SEO-friendly SSR", "Scalable component structure", "Optimized rendering flow"],
       technologies: ["React.js", "Next.js (SSR/SSG)", "HTML5/CSS3/Tailwind", "JavaScript/TypeScript", "REST/API Integration", "Cloud deployment"],
       approachNote: "Solutions are tailored by requirement and budget, from simple static websites to fully custom applications.",
@@ -40,7 +40,7 @@ const caseStudiesData = [
       overview: "Complete e-commerce setup designed for launch, scale, and multi-market growth.",
       problem: "Brand lost potential customers due to slow checkout and manual inventory handling errors.",
       solution: "Built high-performance infrastructure with automated inventory sync and optimized checkout flow.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Multi-platform setup", "Checkout optimization", "Inventory sync", "Global marketplace integration", "Order automation", "Mobile storefront"],
       technologies: ["Shopify", "WooCommerce", "Amazon Seller", "eBay", "Etsy", "Cloud APIs"],
       approachNote: "Platform selection and architecture are based on business goals, scale, and budget; add-ons are separate.",
@@ -60,7 +60,7 @@ const caseStudiesData = [
       overview: "Premium ebook and lead magnet design service focused on authority-building and conversion.",
       problem: "Text-heavy content lacked engagement and failed to convert prospects into qualified leads.",
       solution: "Redesigned assets with structured layouts and publishing-ready formats for major platforms.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Premium ebook design", "Publishing support", "Visual layouts", "Typography optimization", "Conversion structure", "Brand authority focus"],
       technologies: ["Adobe InDesign", "Illustrator", "Figma", "Canva Pro", "EPUB/PDF formatting", "Publishing optimization tools"],
       approachNote: "Assets are created for both visual impact and bookstore compatibility across major distribution channels.",
@@ -80,7 +80,7 @@ const caseStudiesData = [
       overview: "Unified brand kit architecture for pitch decks, reports, social assets, and client documents.",
       problem: "A startup used inconsistent visual styles across channels, reducing trust and brand recall.",
       solution: "Built a master template ecosystem with matching formats for presentations, PDFs, and digital assets.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Master brand kit", "Automated templates", "Cross-format consistency", "Fast production flow", "Reusable systems", "Approval-ready outputs"],
       technologies: ["Figma", "Adobe Creative Suite", "Canva Pro", "Google Slides", "PowerPoint", "PDF tooling"],
       approachNote: "Design systems prioritize cohesion, speed, and repeatability across all communication channels.",
@@ -100,7 +100,7 @@ const caseStudiesData = [
       overview: "High-impact short-form visual production for social ads, reels, and conversion-first campaigns.",
       problem: "Audiences dropped within 2 seconds, causing weak retention and poor ad performance.",
       solution: "Implemented 9:16 hook-first motion frameworks with dynamic transitions and high-contrast storytelling.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Motion graphics", "Vertical ad creatives", "3-second hook strategy", "Macro visual style", "Retention-first pacing", "Pro post-production"],
       technologies: ["After Effects", "Premiere Pro", "DaVinci Resolve", "Final Cut Pro", "Blender", "Audio sync tools"],
       approachNote: "Creative structure is optimized for platform behavior, attention psychology, and rapid message delivery.",
@@ -120,7 +120,7 @@ const caseStudiesData = [
       overview: "Structured faceless production workflows for creators and brands needing consistent output at scale.",
       problem: "Creators lacked time and capacity for regular scripting, editing, and publishing.",
       solution: "Built AI-assisted script, voice, footage assembly, and editing pipelines for repeatable publishing.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Faceless production", "Niche script systems", "AI voice integration", "Stock-visual assembly", "Automated workflows", "Multi-platform adaptation"],
       technologies: ["AI script tools", "TTS engines", "Premiere Pro", "DaVinci Resolve", "After Effects", "Workflow automation tools"],
       approachNote: "Focus is on sustainable systems and visibility growth, not guaranteed platform monetization.",
@@ -140,7 +140,7 @@ const caseStudiesData = [
       overview: "Strategic infographic systems that simplify data-heavy information for stakeholder clarity.",
       problem: "A SaaS team struggled to explain complex architecture to non-technical investors.",
       solution: "Created layered visual narratives and clean infographic structures for fast comprehension.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Data visualization", "Complex-to-simple mapping", "Brand-aligned systems", "Investor-ready design", "Structured hierarchy", "Scannable layouts"],
       technologies: ["Illustrator", "Photoshop", "Figma", "Canva Pro", "Data viz tools", "Presentation systems"],
       approachNote: "Designs reduce explanation friction and improve communication speed in high-stakes conversations.",
@@ -160,7 +160,7 @@ const caseStudiesData = [
       overview: "Data-driven marketing framework optimizing targeting, creatives, funnels, and conversion.",
       problem: "Low ROAS caused by weak targeting, poor creative testing, and limited funnel strategy.",
       solution: "Applied segmentation, A/B testing, CRO, retargeting, and analytics-based budget allocation.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Full-funnel strategy", "Audience segmentation", "Creative testing", "CRO execution", "Retargeting automation", "Analytics reporting"],
       technologies: ["Meta Ads", "Google Ads", "GA4", "Meta Pixel/CAPI", "Shopify", "Hotjar"],
       approachNote: "Channels are selected by ROI efficiency and audience fit instead of one-size-fits-all execution.",
@@ -180,10 +180,10 @@ const caseStudiesData = [
       overview: "Optional support package ensuring security, uptime, and performance for delivered systems.",
       problem: "Production systems degrade without ongoing updates, monitoring, and incident response.",
       solution: "Implemented monitoring, patching, backups, bug fixing, and optimization workflows.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["System monitoring", "Backup management", "Security patching", "Bug fixes", "Performance tuning", "Issue resolution"],
       technologies: ["Server tools", "Cloud services", "Security/firewall tooling", "Monitoring suites", "DevOps utilities", "API health tooling"],
-      approachNote: "Maintenance support is offered for systems developed by Smart Code IT Solutions under separate agreements.",
+      approachNote: "Maintenance support is offered for systems developed by SmartCode IT Solutions under separate agreements.",
       impact: ["Improved stability", "Reduced downtime", "Better security posture"],
       future: ["AI health monitoring", "Predictive incident detection", "Auto-recovery", "Advanced performance layers"],
       note: "Optional support service under dedicated package terms.",
@@ -200,7 +200,7 @@ const caseStudiesData = [
       overview: "Dedicated social management for strategic visibility, trust, and inbound lead generation.",
       problem: "Inactive social channels lowered perceived credibility and stalled audience growth.",
       solution: "Executed a 90-day content and engagement framework with targeted interactions.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["90-day strategy", "High-value content", "Community engagement", "Authority positioning", "Targeted campaigns", "Performance insights"],
       technologies: ["LinkedIn", "X (Twitter)", "Instagram", "Facebook", "Scheduling tools", "Analytics dashboards"],
       approachNote: "Platform focus is determined by audience relevance and lead quality, not vanity metrics.",
@@ -220,7 +220,7 @@ const caseStudiesData = [
       overview: "Intelligent workflow engineering for faster operations, fewer errors, and scalable execution.",
       problem: "Teams spent 40+ man-hours weekly on repetitive coordination and data operations.",
       solution: "Built AI-assisted orchestration with integrations and event-triggered automation layers.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["AI workflow automation", "System integrations", "Automated communications", "Smart data handling", "End-to-end workflows", "Real-time execution"],
       technologies: ["OpenAI", "Gemini", "Zapier", "Make", "n8n", "Supabase"],
       approachNote: "Only the most effective stack is selected based on business goals, cost, and complexity.",
@@ -240,7 +240,7 @@ const caseStudiesData = [
       overview: "High-performance app development for iOS and Android with seamless user journeys.",
       problem: "A retail brand lacked app presence and lost significant mobile traffic and conversions.",
       solution: "Delivered cross-platform app with push notifications, secure checkout, and optimized UX.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["Cross-platform build", "High-performance UX", "Push notifications", "Secure checkout", "Authentication", "Behavior analytics"],
       technologies: ["Flutter/React Native", "Firebase", "API integrations", "Payment gateways", "Analytics tools", "Cloud services"],
       approachNote: "Technology choices are aligned with budget, maintainability, and long-term performance.",
@@ -260,7 +260,7 @@ const caseStudiesData = [
       overview: "Premium DTF printing solution for durable, high-resolution custom apparel and branded merchandise.",
       problem: "Low-quality prints faded and cracked quickly, reducing brand quality and increasing replacement cost.",
       solution: "Implemented high-definition DTF workflows with wash-resistant output and multi-fabric compatibility.",
-      developedBy: "Smart Code IT Solutions",
+      developedBy: "SmartCode IT Solutions",
       features: ["High-resolution DTF prints", "Vibrant long-lasting color", "Multi-fabric support", "Wash-resistant durability", "Corporate branding focus", "Bulk production scale"],
       technologies: ["DTF film transfer systems", "Heat press workflows", "Color calibration process", "Fabric-specific handling", "Bulk print workflows", "Quality assurance checks"],
       approachNote: "Printing is treated as a strategic brand extension system, not only a production task.",
@@ -285,7 +285,7 @@ Solution
 We rebuilt the platform with a modern React + Next.js architecture, mobile-first design, and SSR for better speed, SEO, and conversion.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Approach Note
 Solutions are built by client requirements and budget, from simple static websites to fully dynamic custom-coded systems.
@@ -316,7 +316,7 @@ We build e-commerce solutions based on client needs and budget — from basic st
 We also provide setup across multiple global marketplaces including Amazon, eBay, Etsy, Walmart, Shopify, WooCommerce, Lazada, and other major platforms, depending on business requirements.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Key Features
 🛒 Multi-Platform Store Setup
@@ -367,7 +367,7 @@ We redesigned their content into a cohesive, premium visual system featuring str
 We also provide publishing support across major digital bookstores and reading platforms, enabling brands to distribute their content professionally worldwide.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Key Features
 📘 Premium Ebook & Digital Guide Design
@@ -438,7 +438,7 @@ We developed a high-performance 9:16 motion graphics strategy using extreme macr
 We also provide video editing and post-production services for brands that require professional editing support for their existing content.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Key Features
 🎬 High-Impact Motion Graphics
@@ -489,7 +489,7 @@ We also provide content editing, faceless video production, product-based ads, a
 Additionally, we assist in YouTube channel branding and multi-platform social media presence setup to improve visibility and organic growth potential. Growth-related services (content strategy, branding, distribution support) are offered as separate packages.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Key Features
 🎥 Faceless Content Production System
@@ -537,7 +537,7 @@ Solution
 We designed a series of structured, brand-aligned infographics that converted complex backend logic into clean, layered visual systems. These visuals made technical information easily understandable for investors and stakeholders, improving communication efficiency and decision-making speed.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Key Features
 📊 Data Visualization Design
@@ -584,7 +584,7 @@ Solution
 The ROI Engine applies a full-funnel marketing approach, combining advanced audience segmentation, creative testing, conversion optimization, and retargeting systems to maximize ROI and turn ad spend into a scalable growth engine.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Key Features
 ⚙️ Full-Funnel Marketing Strategy
@@ -642,10 +642,10 @@ Solution
 We provide monitoring, bug fixing, security updates, backups, and performance optimization for supported systems.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Approach Note
-Maintenance is provided under separate support agreements for systems developed by Smart Code IT Solutions.
+Maintenance is provided under separate support agreements for systems developed by SmartCode IT Solutions.
 
 Impact
 Improved uptime, stronger security posture, and more reliable user experience.
@@ -671,7 +671,7 @@ Solution
 We deployed a 90-day strategy with high-value content, engagement workflows, and targeted interaction campaigns.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Approach Note
 Platform prioritization is based on audience relevance and lead quality.
@@ -700,7 +700,7 @@ Solution
 We built automation layers with AI models, orchestration tools, and API integrations for real-time execution.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Approach Note
 Tool stacks are selected by business need, scalability, and cost efficiency.
@@ -729,7 +729,7 @@ Solution
 We delivered a cross-platform mobile app with high-performance UI, secure checkout, and push workflows.
 
 Developed By
-Smart Code IT Solutions
+SmartCode IT Solutions
 
 Approach Note
 Technology decisions are based on scalability, budget efficiency, and long-term maintainability.

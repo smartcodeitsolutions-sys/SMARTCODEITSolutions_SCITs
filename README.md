@@ -1,3 +1,3 @@
-# SmartCodeIT Website
+# SmartCode IT Solutions Website
 
-React + Vite project for the SmartCodeIT website.
+React + Vite project for the SmartCode IT Solutions website.

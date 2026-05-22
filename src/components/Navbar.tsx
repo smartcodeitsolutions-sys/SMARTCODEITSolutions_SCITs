@@ -57,7 +57,7 @@ const Navbar = () => {
           <img src={logo} alt="SmartCode IT Solutions" className="h-10 w-10 rounded-2xl shrink-0" />
           <div className="hidden sm:flex flex-col leading-tight">
             <span className="text-base font-semibold text-foreground">Smart<span className="text-primary">Code</span></span>
-            <span className="text-[11px] uppercase tracking-[0.24em] text-muted-foreground">Digital Agency</span>
+            <span className="text-[11px] uppercase tracking-[0.24em] text-muted-foreground">IT Solutions</span>
           </div>
         </button>
 
@@ -120,7 +120,7 @@ const Navbar = () => {
                   <img src={logo} alt="SmartCode IT Solutions" className="h-10 w-10 rounded-2xl" />
                   <div className="hidden sm:flex flex-col leading-tight">
                     <span className="text-base font-semibold text-foreground">Smart<span className="text-primary">Code</span></span>
-                    <span className="text-[11px] uppercase tracking-[0.24em] text-muted-foreground">Digital Agency</span>
+                    <span className="text-[11px] uppercase tracking-[0.24em] text-muted-foreground">IT Solutions</span>
                   </div>
                 </button>
                 <button
