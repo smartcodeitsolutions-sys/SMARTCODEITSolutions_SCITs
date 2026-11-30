@@ -361,22 +361,6 @@ const ContactSection = () => {
               </div>
             </a>
 
-            {/* Second Branch Location */}
-            <a
-              href="https://www.google.com/maps/search/IBTIHAJ%20Trading%20Company%20(ITC)/@24.95230519,67.07671515,17z?hl=en"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group glass rounded-3xl p-5 flex items-start gap-4 border border-white/10 hover:border-primary/30 transition-all shadow-sm cursor-pointer"
-            >
-              <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center">
-                <MapPin className="text-primary" size={20} />
-              </div>
-              <div>
-                <div className="text-sm font-medium text-muted-foreground">Location - Branch Office</div>
-                <div className="text-foreground font-semibold">DTF Printing Branch (View on Maps)</div>
-              </div>
-            </a>
-
             {/* WhatsApp */}
             <a
               href="https://wa.me/923022120509"
